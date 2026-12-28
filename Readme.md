@@ -29,7 +29,6 @@ Github Username: 'mustaqeemtariq'
 - 🔭 Currently working as a Full Stack Software Engineer :grin:
 - 🌱 Building scalable web applications with modern technologies.
 - 👯 Open to collaborating on open-source projects and innovative ideas :wink:
-- 🥅 2025 Goals: Contribute to Open Source projects
 - 💬 Ask me about anything, I am happy to help :smile:
 - 📬 How to reach me: [Let's get in touch!][linkedin]
 - 🧗 I try to: Go beyond and push the bounds
@@ -160,7 +159,6 @@ Github Username: 'mustaqeemtariq'
 </div><img src="https://github.com/punitkmryh/punitkmryh/blob/master/wave.svg" />
 
 
-[instagram]: https://instagram.com/mustaqeemtariq?igshid=MzNlNGNkZWQ4Mg
 [linkedin]: https://www.linkedin.com/in/mustaqeem-tariq/
 
 
